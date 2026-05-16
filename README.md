@@ -47,6 +47,54 @@ Quill is a modern full-stack blogging platform that allows users to create, mana
 
 * PostgreSQL / MongoDB
 
+# Installation & Setup
+
+## Clone the Repository
+
+```bash id="x8kp2m"
+git clone https://github.com/AP24110010657/BloggingPlatform.git
+```
+
+## Navigate into the Project
+
+```bash id="x7d2ha"
+cd BloggingPlatform
+```
+
+## Install Dependencies
+
+Using npm:
+
+```bash id="m4k7as"
+npm install
+```
+
+Or using Bun:
+
+```bash id="n8s2ql"
+bun install
+```
+
+## Run the Development Server
+
+Using npm:
+
+```bash id="k1v8dl"
+npm run dev
+```
+
+Using Bun:
+
+```bash id="s2q9vn"
+bun run dev
+```
+
+## Open in Browser
+
+```bash id="d9w3za"
+http://localhost:5173
+```
+
 ## Expected Outcome
 
 This project helps developers gain practical experience in:
